@@ -19,9 +19,9 @@
   "private": true,
   "dependencies": {
     "@angular/animations": "^18.0.6",
-    "@angular/common": "^18.0.6",
-    "@angular/compiler": "^18.0.6",
-    "@angular/core": "^18.0.6",
+    "@angular/common": "^19.2.16",
+    "@angular/compiler": "^19.2.18",
+    "@angular/core": "^19.2.20",
     "@angular/fire": "../../dist/packages-dist",
     "@angular/forms": "^18.0.6",
     "@angular/platform-browser": "^18.0.6",
@@ -31,12 +31,12 @@
     "@angular/service-worker": "^18.0.6",
     "@angular/ssr": "^18.0.7",
     "cross-fetch": "^3.1.4",
-    "express": "^4.15.2",
+    "express": "^4.22.0",
     "firebase-admin": "^10.0.2",
     "lodash.isequal": "^4.5.0",
     "rxjs": "~6.6.0",
     "tslib": "^2.1.0",
-    "webpack": "^5.35.0",
+    "webpack": "^5.104.1",
     "zone.js": "~0.14.7"
   },
   "devDependencies": {
